@@ -1,0 +1,4 @@
+# HES Simulator — dépendances Python
+asyncpg==0.29.0
+aiokafka==0.10.0
+python-dotenv==1.0.1
